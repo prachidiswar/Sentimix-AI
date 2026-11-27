@@ -1,0 +1,152 @@
+[
+  {
+    "id": "hng_001",
+    "text": "yaar ye movie sooooo awesome thi",
+    "language_tags": [["yaar", "HI"], ["ye", "HI"], ["movie", "EN"], ["sooooo", "EN"], ["awesome", "EN"], ["thi", "HI"]],
+    "sentiment": "Positive",
+    "toxicity": "clean",
+    "intent": "praise_feedback",
+    "annotator_1": {"sentiment": "Positive", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Positive", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_002",
+    "text": "mera order abhi tak nahi aaya delivery late ho gayi",
+    "language_tags": [["mera", "HI"], ["order", "EN"], ["abhi", "HI"], ["tak", "HI"], ["nahi", "HI"], ["aaya", "HI"], ["delivery", "EN"], ["late", "EN"], ["ho", "HI"], ["gayi", "HI"]],
+    "sentiment": "Negative",
+    "toxicity": "clean",
+    "intent": "delivery_complaint",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_003",
+    "text": "paise kat gaye lekin order confirm nhi hua please refund karo",
+    "language_tags": [["paise", "HI"], ["kat", "HI"], ["gaye", "HI"], ["lekin", "HI"], ["order", "EN"], ["confirm", "EN"], ["nhi", "HI"], ["hua", "HI"], ["please", "EN"], ["refund", "EN"], ["karo", "HI"]],
+    "sentiment": "Negative",
+    "toxicity": "clean",
+    "intent": "payment_issue",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_004",
+    "text": "chutiya app hai bilkul bekaar customer service",
+    "language_tags": [["chutiya", "HI"], ["app", "EN"], ["hai", "HI"], ["bilkul", "HI"], ["bekaar", "HI"], ["customer", "EN"], ["service", "EN"]],
+    "sentiment": "Negative",
+    "toxicity": "hate_speech",
+    "intent": "praise_feedback",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "hate_speech"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "hate_speech"}
+  },
+  {
+    "id": "hng_005",
+    "text": "kya iska price 500 se kam hoga sale me?",
+    "language_tags": [["kya", "HI"], ["iska", "HI"], ["price", "EN"], ["500", "UNIV"], ["se", "HI"], ["kam", "HI"], ["hoga", "HI"], ["sale", "EN"], ["me", "HI"], ["?", "UNIV"]],
+    "sentiment": "Neutral",
+    "toxicity": "clean",
+    "intent": "general_inquiry",
+    "annotator_1": {"sentiment": "Neutral", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Neutral", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_006",
+    "text": "bahut badiya packing thi bhai maza aa gaya ❤️",
+    "language_tags": [["bahut", "HI"], ["badiya", "HI"], ["packing", "EN"], ["thi", "HI"], ["bhai", "HI"], ["maza", "HI"], ["aa", "HI"], ["gaya", "HI"], ["❤️", "UNIV"]],
+    "sentiment": "Positive",
+    "toxicity": "clean",
+    "intent": "praise_feedback",
+    "annotator_1": {"sentiment": "Positive", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Positive", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_007",
+    "text": "wrong size delivery hui hai return pickup kab hoga",
+    "language_tags": [["wrong", "EN"], ["size", "EN"], ["delivery", "EN"], ["hui", "HI"], ["hai", "HI"], ["return", "EN"], ["pickup", "EN"], ["kab", "HI"], ["hoga", "HI"]],
+    "sentiment": "Negative",
+    "toxicity": "clean",
+    "intent": "refund_request",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_008",
+    "text": "b.s.d.k fraud company hai mera paisa khaa gaye",
+    "language_tags": [["b.s.d.k", "HI"], ["fraud", "EN"], ["company", "EN"], ["hai", "HI"], ["mera", "HI"], ["paisa", "HI"], ["khaa", "HI"], ["gaye", "HI"]],
+    "sentiment": "Negative",
+    "toxicity": "obscene",
+    "intent": "payment_issue",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "obscene"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "hate_speech"}
+  },
+  {
+    "id": "hng_009",
+    "text": "mujhe ye order cancel karna hai mistakenly place ho gaya tha",
+    "language_tags": [["mujhe", "HI"], ["ye", "HI"], ["order", "EN"], ["cancel", "EN"], ["karna", "HI"], ["hai", "HI"], ["mistakenly", "EN"], ["place", "EN"], ["ho", "HI"], ["gaya", "HI"], ["tha", "HI"]],
+    "sentiment": "Neutral",
+    "toxicity": "clean",
+    "intent": "cancellation",
+    "annotator_1": {"sentiment": "Neutral", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Neutral", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_010",
+    "text": "camera quality thik thak hai but battery life is super amazing",
+    "language_tags": [["camera", "EN"], ["quality", "EN"], ["thik", "HI"], ["thak", "HI"], ["hai", "HI"], ["but", "EN"], ["battery", "EN"], ["life", "EN"], ["is", "EN"], ["super", "EN"], ["amazing", "EN"]],
+    "sentiment": "Positive",
+    "toxicity": "clean",
+    "intent": "praise_feedback",
+    "annotator_1": {"sentiment": "Positive", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Positive", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_011",
+    "text": "item defective nikla bilkul chalu nahi ho raha",
+    "language_tags": [["item", "EN"], ["defective", "EN"], ["nikla", "HI"], ["bilkul", "HI"], ["chalu", "HI"], ["nahi", "HI"], ["ho", "HI"], ["raha", "HI"]],
+    "sentiment": "Negative",
+    "toxicity": "clean",
+    "intent": "refund_request",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_012",
+    "text": "plz track my shipment tracking ID is TRK992819",
+    "language_tags": [["plz", "EN"], ["track", "EN"], ["my", "EN"], ["shipment", "EN"], ["tracking", "EN"], ["ID", "EN"], ["is", "EN"], ["TRK992819", "UNIV"]],
+    "sentiment": "Neutral",
+    "toxicity": "clean",
+    "intent": "delivery_complaint",
+    "annotator_1": {"sentiment": "Neutral", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Neutral", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_013",
+    "text": "super fast delivery in just 2 days thanks a lot team",
+    "language_tags": [["super", "EN"], ["fast", "EN"], ["delivery", "EN"], ["in", "EN"], ["just", "EN"], ["2", "UNIV"], ["days", "EN"], ["thanks", "EN"], ["a", "EN"], ["lot", "EN"], ["team", "EN"]],
+    "sentiment": "Positive",
+    "toxicity": "clean",
+    "intent": "praise_feedback",
+    "annotator_1": {"sentiment": "Positive", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Positive", "toxicity": "clean"}
+  },
+  {
+    "id": "hng_014",
+    "text": "f**k you and your delivery boy rude behavior",
+    "language_tags": [["f**k", "EN"], ["you", "EN"], ["and", "EN"], ["your", "EN"], ["delivery", "EN"], ["boy", "EN"], ["rude", "EN"], ["behavior", "EN"]],
+    "sentiment": "Negative",
+    "toxicity": "obscene",
+    "intent": "delivery_complaint",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "obscene"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "obscene"}
+  },
+  {
+    "id": "hng_015",
+    "text": "warranty card missing hai box ke andar",
+    "language_tags": [["warranty", "EN"], ["card", "EN"], ["missing", "EN"], ["hai", "HI"], ["box", "EN"], ["ke", "HI"], ["andar", "HI"]],
+    "sentiment": "Negative",
+    "toxicity": "clean",
+    "intent": "general_inquiry",
+    "annotator_1": {"sentiment": "Negative", "toxicity": "clean"},
+    "annotator_2": {"sentiment": "Negative", "toxicity": "clean"}
+  }
+]
