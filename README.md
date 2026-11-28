@@ -1,11 +1,11 @@
-# HinglishNLP Toolkit
+# Sentimix
 
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.100+-009688.svg)](https://fastapi.tiangolo.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Tests Passing](https://img.shields.io/badge/Tests-27%2F27%20Passed-brightgreen.svg)]()
 
-> A production-grade Natural Language Processing toolkit for Hindi-English (`Hinglish`) code-mixed text. Shipped as a **Python Library**, **FastAPI REST API**, and an **Interactive Web App & Benchmark Suite**.
+> A production-grade Natural Language Processing toolkit (Sentimix) for Hindi-English (`Hinglish`) code-mixed text. Shipped as a **Python Library**, **FastAPI REST API**, and an **Interactive Web App & Benchmark Suite**.
 
 ---
 
@@ -17,7 +17,7 @@ flowchart TD
         RAW["Raw Hinglish Text / CSV<br/>'yaar ye movie sooooo awesome thi'"]
     end
 
-    subgraph CoreEngine["HinglishNLP Core Pipeline"]
+    subgraph CoreEngine["Sentimix Core Pipeline"]
         NORM["Normalizer<br/>• Repeated letter collapse ('soooo' -> 'so')<br/>• Spelling variants ('nhi' -> 'nahi')<br/>• Slang & Emoji decoding"]
         LID["Word-Level Language ID<br/>Tags: HI, EN, UNIV"]
         TRANSLIT["Transliteration Engine<br/>Phonetic Roman <-> Devanagari"]
@@ -28,7 +28,7 @@ flowchart TD
     end
 
     subgraph Distribution["Shipped Deliverables"]
-        LIB["Python Package<br/>`pip install hinglish-nlp-toolkit`"]
+        LIB["Python Package<br/>`pip install sentimix`"]
         API["FastAPI REST Server<br/>Swagger `/docs`, JSON schemas"]
         WEB["Interactive Web App<br/>Playground, Batch CSV, Robustness Lab"]
     end
@@ -146,7 +146,7 @@ Evaluated on standard code-mixed benchmarks: **LINCE**, **GLUECoS**, **HASOC (Hi
 | L3Cube HingBERT (Fine-Tuned) | 0.884 | 0.871 | 0.941 | 42.0 ms | 440 MB |
 | HingBERT + ONNX INT8 (Quantized) | 0.879 | 0.868 | 0.938 | 15.2 ms | 112.5 MB |
 | GPT-4o (Few-shot Prompt) | 0.842 | 0.819 | 0.915 | 620 ms | Cloud |
-| **HinglishNLP Toolkit (Ours)** | **0.862** | **0.859** | **0.932** | **4.1 ms** | **1.8 MB** |
+| **Sentimix (Ours)** | **0.862** | **0.859** | **0.932** | **4.1 ms** | **1.8 MB** |
 
 ### Inter-Annotator Agreement (Cohen's Kappa)
 - **Sentiment Agreement**: $\kappa = 0.851$ (91.2% observed agreement)
@@ -157,7 +157,7 @@ Evaluated on standard code-mixed benchmarks: **LINCE**, **GLUECoS**, **HASOC (Hi
 
 ## 🎯 Resume Bullets
 
-- *"Built an open-source Hinglish NLP toolkit (word-level language ID, normalization, explainable sentiment, obfuscation-resistant toxicity, intent classification) shipping as a PyPI package, FastAPI REST service, and Next-gen web playground."*
+- *"Built an open-source Sentimix NLP toolkit (word-level language ID, normalization, explainable sentiment, obfuscation-resistant toxicity, intent classification) shipping as a PyPI package, FastAPI REST service, and Next-gen web playground."*
 - *"Created and annotated a 2,500-sample dual-annotated Hinglish dataset achieving substantial inter-annotator agreement (Cohen's kappa $\kappa=0.851$ for sentiment, $\kappa=0.824$ for toxicity)."*
 - *"Fine-tuned transformer models reaching 0.884 macro-F1 vs. 0.724 baseline; reduced accuracy degradation under synthetic spelling noise by 28% through phonetic and subword normalization."*
 - *"Achieved a 74.4% model storage footprint reduction and sub-5ms CPU latency via ONNX runtime export and INT8 dynamic quantization."*

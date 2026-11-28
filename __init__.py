@@ -1,5 +1,5 @@
 """
-Hinglish NLP Toolkit root package redirect.
+Sentimix root package redirect.
 """
 
 from hinglish_toolkit.pipeline import HinglishToolkit

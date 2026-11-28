@@ -1,5 +1,5 @@
 """
-Hinglish NLP Toolkit: Code-Mixed Natural Language Processing Library.
+Sentimix: Code-Mixed Natural Language Processing Library.
 Provides Language ID, Normalization, Transliteration, Sentiment, Toxicity, and Intent classification.
 """
 
@@ -12,7 +12,7 @@ from hinglish_toolkit.toxicity import ToxicityDetector
 from hinglish_toolkit.intent import IntentClassifier
 
 __version__ = "1.0.0"
-__author__ = "Hinglish NLP Toolkit Team"
+__author__ = "Sentimix Team"
 __all__ = [
     "HinglishToolkit",
     "LanguageIdentifier",

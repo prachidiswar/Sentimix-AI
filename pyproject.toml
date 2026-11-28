@@ -3,14 +3,14 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "hinglish-nlp-toolkit"
+name = "sentimix"
 version = "1.0.0"
-description = "Comprehensive NLP toolkit for Hindi-English code-mixed text"
+description = "Sentimix: Comprehensive NLP toolkit for Hindi-English code-mixed text"
 readme = "README.md"
 requires-python = ">=3.8"
 license = { text = "MIT" }
-authors = [{ name = "Hinglish NLP Team" }]
-keywords = ["hinglish", "nlp", "code-mixing", "sentiment", "toxicity", "transliteration", "fastapi"]
+authors = [{ name = "Sentimix Team" }]
+keywords = ["sentimix", "hinglish", "nlp", "code-mixing", "sentiment", "toxicity", "transliteration", "fastapi"]
 
 dependencies = [
     "pydantic>=2.0.0",

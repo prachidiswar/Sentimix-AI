@@ -1,4 +1,4 @@
-# Multi-stage lightweight Dockerfile for Hinglish NLP Toolkit
+# Multi-stage lightweight Dockerfile for Sentimix
 FROM python:3.12-slim AS base
 
 WORKDIR /app

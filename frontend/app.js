@@ -1,5 +1,5 @@
 /**
- * Hinglish NLP Toolkit Frontend Interactive Logic
+ * Sentimix Frontend Interactive Logic
  */
 
 const PRESETS = [
@@ -313,7 +313,7 @@ async function loadBenchmarks() {
     tbody.innerHTML = "";
 
     data.models.forEach(m => {
-      const isOur = m.model.includes("HinglishNLP Toolkit");
+      const isOur = m.model.includes("Sentimix");
       const tr = document.createElement("tr");
       tr.className = isOur ? "bg-indigo-950/40 border-l-2 border-indigo-500 font-semibold" : "hover:bg-slate-900/60";
       tr.innerHTML = `

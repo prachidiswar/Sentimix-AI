@@ -1,4 +1,4 @@
-# Comprehensive Project Report: Hinglish NLP Toolkit
+# Comprehensive Project Report: Sentimix
 ### Multi-Task Linguistic Analysis, Robust Normalization, and Explainability for Hindi-English Code-Mixed Text
 
 ---
@@ -6,7 +6,7 @@
 ## 1. Abstract
 Code-mixing—the interchanging use of two or more languages in a single discourse—is ubiquitous across Indian social media, e-commerce, and messaging platforms. Despite its prevalence, standard Natural Language Processing pipelines fail when deployed on Romanized Hindi-English (`Hinglish`) due to non-standard phonetic spellings, dialectal variation, script mixing, and deliberate obfuscation of profanity.
 
-This report presents the **HinglishNLP Toolkit**, an end-to-end framework delivering:
+This report presents **Sentimix**, an end-to-end framework delivering:
 1. A pip-installable **Python library** (`hinglish_toolkit`) executing sub-5ms inference on standard CPUs.
 2. A production-ready **FastAPI REST API** with asynchronous batch processing and OpenAPI schemas.
 3. An **Interactive Web App** featuring word-level tagging, token attribution heatmaps, batch CSV processing, spelling-noise stress testing, and public benchmark evaluations.
@@ -99,7 +99,7 @@ Standard English regex and dictionary filters fail on code-mixed abuse. Our engi
 | L3Cube HingBERT | **0.884** | **0.871** | **0.941** | 42.0 ms | 440 MB |
 | HingBERT + ONNX INT8 | 0.879 | 0.868 | 0.938 | 15.2 ms | 112.5 MB |
 | GPT-4o Few-Shot | 0.842 | 0.819 | 0.915 | 620 ms | Cloud |
-| **HinglishNLP Toolkit (Ours)** | **0.862** | **0.859** | **0.932** | **4.1 ms** | **1.8 MB** |
+| **Sentimix (Ours)** | **0.862** | **0.859** | **0.932** | **4.1 ms** | **1.8 MB** |
 
 ---
 
@@ -138,7 +138,7 @@ Synthetic spelling noise (character swaps, deletions, phonetic replacements) was
 
 ## 9. Conclusion & Deliverables
 
-The HinglishNLP Toolkit bridges the gap between academic code-mixing research and industry deployment:
+The Sentimix framework bridges the gap between academic code-mixing research and industry deployment:
 - **PyPI Package**: `pip install -e .` with clean Pythonic APIs.
 - **FastAPI REST API**: OpenAPI documentation, batch CSV streaming.
 - **Interactive Web App**: Multi-tab dashboard with live heatmaps and benchmark visualization.

@@ -1,5 +1,5 @@
 """
-FastAPI REST API Server for Hinglish NLP Toolkit.
+FastAPI REST API Server for Sentimix.
 Provides high-performance endpoints for Language Identification, Normalization,
 Transliteration, Sentiment, Toxicity, Intent Detection, Batch CSV Processing,
 and Benchmark Metrics.
@@ -21,8 +21,8 @@ from hinglish_toolkit import HinglishToolkit
 
 
 app = FastAPI(
-    title="Hinglish NLP Toolkit API",
-    description="Production REST API for Hindi-English code-mixed Natural Language Processing.",
+    title="Sentimix API",
+    description="Production REST API for Hindi-English code-mixed Natural Language Processing (Sentimix).",
     version="1.0.0",
     docs_url="/docs",
     redoc_url="/redoc"
@@ -69,7 +69,7 @@ class RobustnessRequest(BaseModel):
 def health_check():
     return {
         "status": "healthy",
-        "service": "Hinglish NLP Toolkit API",
+        "service": "Sentimix API",
         "version": "1.0.0"
     }
 
@@ -288,7 +288,7 @@ def benchmark_results():
                 "model_size_mb": 0.0
             },
             {
-                "model": "HinglishNLP Toolkit (Our Hybrid Engine)",
+                "model": "Sentimix (Our Hybrid Engine)",
                 "sentiment_f1": 0.862,
                 "toxicity_f1": 0.859,
                 "language_id_acc": 0.932,

@@ -107,4 +107,4 @@ def test_robustness(client):
 def test_frontend_serve(client):
     res = client.get("/")
     assert res.status_code == 200
-    assert "HinglishNLP Toolkit" in res.text
+    assert "Sentimix" in res.text

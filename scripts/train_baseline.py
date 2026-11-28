@@ -95,7 +95,7 @@ def run_benchmark():
     f1_char = f1_score(test_labels, preds_char, average="macro")
 
     print("=" * 65)
-    print("[BENCHMARK] HINGLISH NLP BENCHMARK RESULTS")
+    print("[BENCHMARK] SENTIMIX BENCHMARK RESULTS")
     print("=" * 65)
     print(f"1. Baseline (TF-IDF Word + LR):   Accuracy={acc_word:.3f} | Macro-F1={f1_word:.3f}")
     print(f"2. Char N-Gram (2-5 char + LR):   Accuracy={acc_char:.3f} | Macro-F1={f1_char:.3f}")

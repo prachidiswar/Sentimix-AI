@@ -1,4 +1,4 @@
-name: Hinglish NLP CI
+name: Sentimix CI
 
 on:
   push:

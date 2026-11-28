@@ -4,14 +4,14 @@ with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
 setup(
-    name="hinglish-nlp-toolkit",
+    name="sentimix",
     version="1.0.0",
-    author="Hinglish NLP Team",
-    author_email="dev@hinglishnlp.org",
-    description="Production-grade toolkit for Hindi-English code-mixed Natural Language Processing",
+    author="Sentimix Team",
+    author_email="dev@sentimix.org",
+    description="Sentimix: Production-grade toolkit for Hindi-English code-mixed Natural Language Processing",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/hinglish-nlp/hinglish-toolkit",
+    url="https://github.com/hinglish-nlp/sentimix",
     packages=find_packages(),
     include_package_data=True,
     classifiers=[
@@ -32,7 +32,7 @@ setup(
     },
     entry_points={
         "console_scripts": [
-            "hinglish-cli=hinglish_toolkit.pipeline:main",
+            "sentimix-cli=hinglish_toolkit.pipeline:main",
         ],
     },
 )

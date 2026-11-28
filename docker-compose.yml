@@ -1,11 +1,11 @@
 version: '3.8'
 
 services:
-  hinglish-nlp:
+  sentimix:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: hinglish_nlp_server
+    container_name: sentimix_server
     ports:
       - "8000:8000"
     environment:
